@@ -1,6 +1,6 @@
 # Insurance-Data-Analysis
-This project focuses on analyzing a Insurance dataset using python libraries to uncover insights related to pricing, trends, demand, claims , and affordability.
-Insurance Data Analysis Case Study
+**Insurance Data Analysis Case Study**
+
 End-to-end exploratory data analysis and feature engineering on insurance policy, payment, claims, and medical checkup data. The goal is to understand drivers of customer churn, claim risk, and payment behavior to support retention, pricing, and underwriting decisions.
 
 Problem Statement
@@ -18,12 +18,16 @@ payments.csv	Payment transactions	Policy ID, Payment Amount, Payment Method, Mis
 claims.csv	Claim records	Policy ID, Claim Amount, Claim Status, Year
 medical_checkups.csv	Health checkup data	Policy ID, BMI, Blood Pressure, Diabetes Risk
 Project Structure
+
 .
 ├── notebooks/                  # Analysis notebooks by stage
 ├── data/                       # Raw CSV files
 ├── outputs/                    # Charts and intermediate results
 ├── Insurance_Data_Analysis_Project_Summary.pdf
 └── README.md
+
+
+
 Analysis Pipeline
 Sampling & Data Extraction
 Stratified sampling on payment method, unique policy extraction, consistency validation.
